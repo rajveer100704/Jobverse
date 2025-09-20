@@ -1,0 +1,5 @@
+paramiko
+fastapi
+uvicorn
+jinja2
+aiofiles
